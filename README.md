@@ -165,6 +165,7 @@ More info [here](http://tensorflow.org).
 * [Guild AI](https://guild.ai) - Task runner and package manager for TensorFlow
 * [ML Workspace](https://github.com/ml-tooling/ml-workspace) - All-in-one web IDE for machine learning and data science. Combines Tensorflow, Jupyter, VS Code, Tensorboard, and many other tools/libraries into one Docker image.
 * [create-tf-app](https://github.com/radi-cho/create-tf-app) - Project builder command line tool for Tensorflow covering environment management, linting, and logging.
+* [huggingface-models-hub-mcp](https://github.com/theluckystrike/huggingface-models-hub-mcp) - Zero-key MCP server for searching Hugging Face models, tags, and TensorFlow compatible weights.
 
 <a name="video" />
 
